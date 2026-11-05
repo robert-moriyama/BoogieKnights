@@ -22,7 +22,26 @@ public class PlayerMovement : MonoBehaviour
 
     private void FaceCorrectDirection()
     {
-        
+        // if not facing correct direction
+        if (isNotFacingCorrectDirection())
+        {
+            Flip();
+        }
+    }
+
+    private void Flip()
+    {
+        transform.localScale = new Vector3(transform.localScale.x * -1, transform.localScale.y, transform.localScale.z);
+    }
+
+    private bool isNotFacingCorrectDirection()
+    {
+        if ((moveDirection.x > 0 && transform.localScale.x < 0) || (moveDirection.x < 0 && transform.localScale.x > 0))
+        {
+            return true;
+        }
+
+        return false;
     }
     
     private void Animate()
