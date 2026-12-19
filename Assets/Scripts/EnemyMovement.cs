@@ -116,7 +116,6 @@ public class EnemyMovement : MonoBehaviour
         ExitCurrentAnimation();
         currentState = state;
         StartNewAnimation();
-        print("Enemy State: " + currentState);
     }
 
     private void ExitCurrentAnimation()

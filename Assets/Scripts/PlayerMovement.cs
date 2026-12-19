@@ -10,7 +10,6 @@ public class PlayerMovement : MonoBehaviour
     public void OnMove(InputValue value)
     {
         moveDirection = value.Get<Vector2>();
-        print(moveDirection.x + "," + moveDirection.y);
     }
 
     public void FixedUpdate()
