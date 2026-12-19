@@ -47,6 +47,7 @@ GameObject:
   - component: {fileID: 8650411341149808013}
   - component: {fileID: 3683319584092114336}
   - component: {fileID: 3438544350450087904}
+  - component: {fileID: 636528112422852267}
   m_Layer: 7
   m_Name: Enemy
   m_TagString: Enemy
@@ -260,6 +261,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30e57c090b925415f94ad6419fb6e009, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+  EnemyDrop: {fileID: 636528112422852267}
+--- !u!114 &636528112422852267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6223645126082486240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebcf4aee336a74321838849b29878b44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDrop
+  InteractTilemap: {fileID: 0}
+  TileToPlace: {fileID: 11400000, guid: b8565daa4f9f24b4f9d88a3f001b48b7, type: 2}
 --- !u!1 &8078591490517838494
 GameObject:
   m_ObjectHideFlags: 0
